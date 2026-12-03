@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>物理基礎 公式選択トレーニング</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#172033;--muted:#667085;--line:#d7deea;--primary:#2457d6;--primary2:#173e9e;--ok:#117a4b;--bad:#b42318;--warn:#9a6700;--shadow:0 10px 30px rgba(29,55,96,.10)}
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+button,select,input,textarea{font:inherit} button{cursor:pointer}.wrap{max-width:760px;margin:auto;padding:16px 14px 40px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:4px 0 14px}.brand{font-weight:800;font-size:clamp(18px,5vw,25px)}.pill{background:#e8eefc;color:#173e9e;border-radius:999px;padding:7px 11px;font-size:13px;font-weight:700;white-space:nowrap}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}.hero{background:linear-gradient(135deg,#eef3ff,#fff 60%)}h1,h2,h3{line-height:1.25;margin:.2em 0 .7em}h2{font-size:21px}.muted{color:var(--muted)}.small{font-size:13px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-weight:700}.field input,.field select{width:100%;padding:12px;border:1px solid #bdc8d8;border-radius:11px;background:#fff}.btn{border:0;border-radius:12px;padding:13px 16px;font-weight:800}.btn.primary{background:var(--primary);color:#fff}.btn.primary:hover{background:var(--primary2)}.btn.secondary{background:#eef2f8;color:#25324a}.btn.danger{background:#fff0ee;color:var(--bad);border:1px solid #f3c7c1}.btn:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.actions .btn{flex:1;min-width:140px}.hidden{display:none!important}.progress{height:11px;background:#e6ebf3;border-radius:999px;overflow:hidden}.progress>div{height:100%;background:linear-gradient(90deg,#2457d6,#5a83e8);width:0}.stats{display:flex;justify-content:space-between;gap:8px;margin:8px 0 12px;font-size:14px;font-weight:700}.qid{display:inline-block;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#edf2ff;color:#173e9e;padding:5px 8px;border-radius:8px;font-weight:800}.problem{font-size:18px;font-weight:700;background:#f8fafc;border-left:5px solid var(--primary);padding:15px;border-radius:8px;margin:12px 0 18px}.vars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.varrow{border:1px solid var(--line);border-radius:12px;padding:10px;background:#fbfcfe}.varrow label{display:block;font-weight:800;font-size:18px;margin-bottom:5px}.varrow select{width:100%;padding:10px;border:1px solid #bdc8d8;border-radius:9px;background:#fff}.notice{border-radius:10px;padding:11px 13px;margin:12px 0;font-weight:700}.notice.ok{background:#eaf8f1;color:var(--ok)}.notice.bad{background:#fff0ee;color:var(--bad)}.notice.warn{background:#fff8df;color:var(--warn)}.formula-grid{display:grid;gap:9px}.formula{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:12px}.formula:hover,.formula.selected{border-color:var(--primary);background:#eef3ff}.formula .tag{font-weight:900;color:var(--primary);min-width:34px}.formula .eq{font-family:Georgia,"Times New Roman",serif;font-size:18px}.section-title{font-size:14px;color:var(--muted);font-weight:800;margin:16px 0 7px}.resultbox{white-space:pre-wrap;word-break:break-word;background:#111827;color:#f9fafb;border-radius:12px;padding:14px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;max-height:430px;overflow:auto}.lookup{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}.instructions{background:#fff;border:1px solid #cad5e6;border-radius:14px;padding:14px 16px;margin:16px 0}.instructions h2{font-size:18px;margin:0 0 8px}.instructions ul{margin:8px 0 0;padding-left:1.4em}.compact-context{position:sticky;top:8px;z-index:3;background:#f8fafc;border:1px solid #cbd6e7;border-left:5px solid var(--primary);border-radius:12px;padding:12px;margin:0 0 14px;box-shadow:0 6px 16px rgba(29,55,96,.10)}.compact-context .mini-problem{font-weight:750;margin-bottom:8px}.summary-vars{display:flex;flex-wrap:wrap;gap:6px}.summary-vars span{background:#fff;border:1px solid #cbd6e7;border-radius:8px;padding:4px 8px;font-weight:800;font-size:14px}.locked{opacity:.72}.answer{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:13px;margin-top:12px}.tiny{font-size:11px;color:var(--muted)}.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:16px}details summary{cursor:pointer;font-weight:800}.teacher-table{width:100%;border-collapse:collapse;font-size:13px}.teacher-table th,.teacher-table td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+@media (max-width:520px){.grid2,.vars{grid-template-columns:1fr}.card{padding:15px}.problem{font-size:16px}.top{align-items:flex-start;flex-direction:column}.actions{flex-direction:column}.actions .btn{width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><div class="brand">物理基礎 公式選択トレーニング</div><div class="pill" id="topStatus">開始前</div></div>
+
+  <section id="startScreen" class="card hero">
+    <h1>問題文から、使う式を見つけよう</h1>
+    <p class="muted">問題文から必要な情報を整理し、使う式を選ぶ練習です。次のやり方を読んでから始めてください。</p>
+    <div class="instructions">
+      <h2>やり方</h2>
+      <p>問題文を読み、まず <strong>v₀・v・g・t・y</strong> の情報を整理します。</p>
+      <ul>
+        <li><strong>数値が分かるもの</strong> → 数値</li>
+        <li><strong>求めるもの</strong> →「？」</li>
+        <li><strong>0と分かるもの</strong> →「0」</li>
+        <li><strong>必要な情報がないもの</strong> →「なし」</li>
+      </ul>
+      <p>5つすべてを選んで一括判定します。正解したら、整理した情報をもとに<strong>使う式を1つ選びます</strong>。間違えた場合は、同じ問題をやり直さず次の問題へ進みます。</p>
+    </div>
+    <div class="notice warn" style="font-size:16px; line-height:1.7; margin:18px 0;"><strong>途中保存はされません。</strong><br>再読み込みすると進行中の記録は消え、最初からやり直しになります。スタートしたら、結果画面が出るところまで続けて取り組んでください。</div>
+    <div class="grid2">
+      <div class="field"><label for="studentClass">クラス</label><select id="studentClass"><option value="">選択してください</option><option value="3A">3A</option><option value="3B">3B</option></select></div>
+      <div class="field"><label for="studentNumber">番号</label><select id="studentNumber"><option value="">選択してください</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option></select></div>
+    </div>
+    <div class="field"><label for="quota">正答ノルマ</label><select id="quota"><option value="5">5問</option><option value="10" selected>10問</option><option value="15">15問</option><option value="20">20問</option></select></div>
+    <div class="actions"><button class="btn primary" id="startBtn">スタート</button><button class="btn secondary" id="teacherOpenBtn">先生用：問題IDを確認</button></div>
+    
+  </section>
+
+  <section id="gameScreen" class="hidden">
+    <div class="card">
+      <div class="stats"><span id="scoreText">正答 0 / 10</span><span id="attemptText">挑戦 0問</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+    </div>
+    <div class="card">
+      <div><span class="qid" id="questionId">Q-00000000</span></div>
+      <div class="problem" id="problemText"></div>
+      <div id="infoStage">
+        <h2>1．文字の情報を整理する</h2>
+        <p class="muted small">5項目をすべて選び、「一括判定」を押してください。</p>
+        <div class="vars" id="varsArea"></div>
+        <div id="infoMessage"></div>
+        <div class="actions"><button class="btn primary" id="checkInfoBtn">一括判定</button></div>
+      </div>
+      <div id="formulaStage" class="hidden">
+        <div class="compact-context" id="formulaContext"></div>
+        <h2>2．使う式を選ぶ</h2>
+        <p class="muted small">問題文と整理した情報を見ながら、9つの式から1つ選んでください。</p>
+        <div id="formulaArea"></div>
+        <div id="formulaMessage"></div>
+        <div class="actions"><button class="btn primary" id="checkFormulaBtn" disabled>式を判定</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resultScreen" class="card hidden">
+    <h2>ノルマ達成</h2>
+    <div class="notice ok">結果の記録が完成しました。下のボタンで全文をコピーし、指定されたフォームに貼り付けてください。</div>
+    <div class="resultbox" id="resultText"></div>
+    <div class="actions"><button class="btn primary" id="copyBtn">結果をコピー</button><button class="btn secondary" id="restartBtn">最初から</button></div>
+    <div id="copyMessage"></div>
+  </section>
+
+  <section id="teacherScreen" class="card hidden">
+    <h2>先生用：問題ID確認</h2>
+    <p class="muted">リザルトに記載された問題IDを入力すると、問題文と正解を復元します。</p>
+    <div class="field"><label for="lookupId">問題ID</label><input id="lookupId" inputmode="text" autocomplete="off" placeholder="例：Q-1A2B3C4D"></div>
+    <div class="actions"><button class="btn primary" id="lookupBtn">問題を復元</button><button class="btn secondary" id="teacherBackBtn">戻る</button></div>
+    <div id="lookupResult"></div>
+    <details class="lookup"><summary>式の一覧を確認</summary><div id="teacherFormulaList"></div></details>
+  </section>
+  <div class="footer">物理基礎・落下運動</div>
+</div>
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s);
+const formulas=[
+ {id:'A1',label:'A①',group:'自由落下',html:'v = gt',text:'v=gt'},
+ {id:'A2',label:'A②',group:'自由落下',html:'y = ½gt²',text:'y=1/2gt^2'},
+ {id:'A3',label:'A③',group:'自由落下',html:'v² = 2gy',text:'v^2=2gy'},
+ {id:'B1',label:'B①',group:'鉛直投げ下ろし',html:'v = v₀ + gt',text:'v=v0+gt'},
+ {id:'B2',label:'B②',group:'鉛直投げ下ろし',html:'y = v₀t + ½gt²',text:'y=v0t+1/2gt^2'},
+ {id:'B3',label:'B③',group:'鉛直投げ下ろし',html:'v² − v₀² = 2gy',text:'v^2-v0^2=2gy'},
+ {id:'C1',label:'C①',group:'鉛直投げ上げ',html:'v = v₀ − gt',text:'v=v0-gt'},
+ {id:'C2',label:'C②',group:'鉛直投げ上げ',html:'y = v₀t − ½gt²',text:'y=v0t-1/2gt^2'},
+ {id:'C3',label:'C③',group:'鉛直投げ上げ',html:'v² − v₀² = −2gy',text:'v^2-v0^2=-2gy'}
+];
+const vars=['v₀','v','g','t','y'];
+let state={name:'',quota:10,score:0,attempts:0,start:null,logs:[],current:null,selectedFormula:null,used:new Set()};
+function xorshift(seed){let x=seed>>>0;return()=>{x^=x<<13;x^=x>>>17;x^=x<<5;return (x>>>0)/4294967296}}
+function hex8(n){return (n>>>0).toString(16).toUpperCase().padStart(8,'0')}
+function checksum(core){let x=0x5A17C9E3;for(const c of core){x=((x<<5)-x+c.charCodeAt(0))>>>0}return (x%36).toString(36).toUpperCase()}
+function makeId(seed){const core=hex8(seed);return 'Q-'+core+'-'+checksum(core)}
+function parseId(id){const m=String(id).trim().toUpperCase().match(/^Q-([0-9A-F]{8})-([0-9A-Z])$/);if(!m||checksum(m[1])!==m[2])return null;return parseInt(m[1],16)>>>0}
+function pick(r,a){return a[Math.floor(r()*a.length)]}
+function fmt(n){return Number.isInteger(n)?String(n):String(Number(n.toFixed(1)))}
+function questionFromSeed(seed){
+ const r=xorshift(seed), target=['v₀','v','t','y'][Math.floor(r()*4)], id=makeId(seed);
+ const v0=pick(r,[2,3,4,5,6,8,10,12,15,20]), t=pick(r,[1,1.5,2,2.5,3,4,5]), v=pick(r,[9.8,14.7,19.6,24.5,29.4,39.2]), y=pick(r,[4.9,9.8,19.6,22.5,39.2,44.1,78.4]);
+ const templates={
+  'v₀':[
+   {f:'B1',text:`小球を鉛直下向きに投げ下ろした。${fmt(t)}秒後の速度は${fmt(v)} m/sであった。初速度は何m/sか。`,a:{'v₀':'？','v':fmt(v),'g':'9.8','t':fmt(t),'y':'なし'}},
+   {f:'B2',text:`小球を鉛直下向きに投げ下ろしたところ、${fmt(t)}秒間に${fmt(y)} m落下した。初速度は何m/sか。`,a:{'v₀':'？','v':'なし','g':'9.8','t':fmt(t),'y':fmt(y)}},
+   {f:'B3',text:`小球を鉛直下向きに投げ下ろしたところ、${fmt(y)} m落下したときの速度は${fmt(v)} m/sであった。初速度は何m/sか。`,a:{'v₀':'？','v':fmt(v),'g':'9.8','t':'なし','y':fmt(y)}},
+   {f:'C1',text:`小球を鉛直上向きに投げ上げた。${fmt(t)}秒後の速度は${fmt(v)} m/sであった。初速度は何m/sか。`,a:{'v₀':'？','v':fmt(v),'g':'9.8','t':fmt(t),'y':'なし'}},
+   {f:'C2',text:`小球を鉛直上向きに投げ上げたところ、${fmt(t)}秒後の高さは${fmt(y)} mであった。初速度は何m/sか。`,a:{'v₀':'？','v':'なし','g':'9.8','t':fmt(t),'y':fmt(y)}},
+   {f:'C3',text:`小球を鉛直上向きに投げ上げたところ、${fmt(y)} mの高さでの速度は${fmt(v)} m/sであった。初速度は何m/sか。`,a:{'v₀':'？','v':fmt(v),'g':'9.8','t':'なし','y':fmt(y)}}
+  ],
+  'v':[
+   {f:'A1',text:`小球を静かに落下させた。${fmt(t)}秒後の速度は何m/sか。`,a:{'v₀':'0','v':'？','g':'9.8','t':fmt(t),'y':'なし'}},
+   {f:'A3',text:`小球を静かに落下させた。${fmt(y)} m落下したときの速度は何m/sか。`,a:{'v₀':'0','v':'？','g':'9.8','t':'なし','y':fmt(y)}},
+   {f:'B1',text:`小球を鉛直下向きに初速度${fmt(v0)} m/sで投げ下ろした。${fmt(t)}秒後の速度は何m/sか。`,a:{'v₀':fmt(v0),'v':'？','g':'9.8','t':fmt(t),'y':'なし'}},
+   {f:'B3',text:`小球を鉛直下向きに初速度${fmt(v0)} m/sで投げ下ろした。${fmt(y)} m落下したときの速度は何m/sか。`,a:{'v₀':fmt(v0),'v':'？','g':'9.8','t':'なし','y':fmt(y)}},
+   {f:'C1',text:`小球を鉛直上向きに初速度${fmt(v0)} m/sで投げ上げた。${fmt(t)}秒後の速度は何m/sか。`,a:{'v₀':fmt(v0),'v':'？','g':'9.8','t':fmt(t),'y':'なし'}},
+   {f:'C3',text:`小球を鉛直上向きに初速度${fmt(v0)} m/sで投げ上げた。${fmt(y)} mの高さでの速度は何m/sか。`,a:{'v₀':fmt(v0),'v':'？','g':'9.8','t':'なし','y':fmt(y)}}
+  ],
+  't':[
+   {f:'A1',text:`小球を静かに落下させた。速度が${fmt(v)} m/sになるのは、落下を始めてから何秒後か。`,a:{'v₀':'0','v':fmt(v),'g':'9.8','t':'？','y':'なし'}},
+   {f:'A2',text:`小球を静かに落下させた。${fmt(y)} m落下するのは、落下を始めてから何秒後か。`,a:{'v₀':'0','v':'なし','g':'9.8','t':'？','y':fmt(y)}},
+   {f:'B1',text:`小球を鉛直下向きに初速度${fmt(v0)} m/sで投げ下ろした。速度が${fmt(v)} m/sになるまでの時間は何秒か。`,a:{'v₀':fmt(v0),'v':fmt(v),'g':'9.8','t':'？','y':'なし'}},
+   {f:'B2',text:`小球を鉛直下向きに初速度${fmt(v0)} m/sで投げ下ろした。${fmt(y)} m落下するまでの時間は何秒か。`,a:{'v₀':fmt(v0),'v':'なし','g':'9.8','t':'？','y':fmt(y)}},
+   {f:'C1',text:`小球を鉛直上向きに初速度${fmt(v0)} m/sで投げ上げた。速度が${fmt(v)} m/sになるのは、投げ上げてから何秒後か。`,a:{'v₀':fmt(v0),'v':fmt(v),'g':'9.8','t':'？','y':'なし'}},
+   {f:'C2',text:`小球を鉛直上向きに初速度${fmt(v0)} m/sで投げ上げた。高さが${fmt(y)} mになるのは、投げ上げてから何秒後か。`,a:{'v₀':fmt(v0),'v':'なし','g':'9.8','t':'？','y':fmt(y)}}
+  ],
+  'y':[
+   {f:'A2',text:`小球を静かに落下させた。${fmt(t)}秒間に落下する距離は何mか。`,a:{'v₀':'0','v':'なし','g':'9.8','t':fmt(t),'y':'？'}},
+   {f:'A3',text:`小球を静かに落下させた。速度が${fmt(v)} m/sになったときの落下距離は何mか。`,a:{'v₀':'0','v':fmt(v),'g':'9.8','t':'なし','y':'？'}},
+   {f:'B2',text:`小球を鉛直下向きに初速度${fmt(v0)} m/sで投げ下ろした。${fmt(t)}秒間に落下する距離は何mか。`,a:{'v₀':fmt(v0),'v':'なし','g':'9.8','t':fmt(t),'y':'？'}},
+   {f:'B3',text:`小球を鉛直下向きに初速度${fmt(v0)} m/sで投げ下ろした。速度が${fmt(v)} m/sになったときの落下距離は何mか。`,a:{'v₀':fmt(v0),'v':fmt(v),'g':'9.8','t':'なし','y':'？'}},
+   {f:'C2',text:`小球を鉛直上向きに初速度${fmt(v0)} m/sで投げ上げた。${fmt(t)}秒後の高さは何mか。`,a:{'v₀':fmt(v0),'v':'なし','g':'9.8','t':fmt(t),'y':'？'}},
+   {f:'C3',text:`小球を鉛直上向きに初速度${fmt(v0)} m/sで投げ上げた。速度が${fmt(v)} m/sになったときの高さは何mか。`,a:{'v₀':fmt(v0),'v':fmt(v),'g':'9.8','t':'なし','y':'？'}}
+  ]
+ };
+ const chosen=pick(r,templates[target]), formula=formulas.find(f=>f.id===chosen.f);
+ return {seed,id,formula,answers:chosen.a,text:chosen.text,target};
+}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function allOptions(q){const vals=new Set(['0','9.8','？','なし']);Object.values(q.answers).forEach(v=>vals.add(v));
+ const nums=(q.text.match(/\d+(?:\.\d+)?/g)||[]);nums.forEach(v=>vals.add(v));return [...vals];}
+function renderVars(q){const opts=allOptions(q);$('#varsArea').innerHTML=vars.map(v=>`<div class="varrow"><label>${v}</label><select data-var="${v}"><option value="">選択してください</option>${opts.map(o=>`<option value="${o}">${o}</option>`).join('')}</select></div>`).join('')}
+function renderFormulas(){let html='';for(const g of ['自由落下','鉛直投げ下ろし','鉛直投げ上げ']){html+=`<div class="section-title">${g}</div><div class="formula-grid">`;html+=formulas.filter(f=>f.group===g).map((f,i)=>`<button type="button" class="formula" data-formula="${f.id}"><span class="tag">${['①','②','③'][i]}</span><span class="eq">${f.html}</span></button>`).join('')+'</div>'}$('#formulaArea').innerHTML=html;document.querySelectorAll('.formula').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.formula').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');state.selectedFormula=b.dataset.formula;$('#checkFormulaBtn').disabled=false}))}
+function updateStats(){ $('#scoreText').textContent=`正答 ${state.score} / ${state.quota}`;$('#attemptText').textContent=`挑戦 ${state.attempts}問`;$('#progressBar').style.width=`${Math.min(100,state.score/state.quota*100)}%`;$('#topStatus').textContent=`正答 ${state.score}/${state.quota}`}
+function newQuestion(){let seed;do{seed=(crypto.getRandomValues(new Uint32Array(1))[0]>>>0)}while(state.used.has(seed));state.used.add(seed);state.current=questionFromSeed(seed);state.selectedFormula=null;$('#questionId').textContent=state.current.id;$('#problemText').textContent=state.current.text;$('#problemText').classList.remove('hidden');renderVars(state.current);renderFormulas();$('#infoStage').classList.remove('hidden');$('#formulaStage').classList.add('hidden');$('#infoMessage').innerHTML='';$('#formulaMessage').innerHTML='';$('#formulaContext').innerHTML='';$('#checkInfoBtn').disabled=false;window.scrollTo({top:0,behavior:'smooth'})}
+function readAnswers(){const a={};document.querySelectorAll('[data-var]').forEach(s=>a[s.dataset.var]=s.value);return a}
+function endAttempt(log){state.attempts++;state.logs.push(log);updateStats();if(state.score>=state.quota){setTimeout(showResult,2200)}else{setTimeout(newQuestion,2200)}}
+$('#checkInfoBtn').addEventListener('click',()=>{const a=readAnswers();if(vars.some(v=>!a[v])){$('#infoMessage').innerHTML='<div class="notice warn">すべての文字について選んでください。</div>';return}$('#checkInfoBtn').disabled=true;const ok=vars.every(v=>a[v]===state.current.answers[v]);const base={id:state.current.id,problem:state.current.text,studentAnswers:a,correctAnswers:state.current.answers,infoCorrect:ok,chosenFormula:'－',correctFormula:state.current.formula.text,formulaCorrect:null,earned:false};if(!ok){$('#infoMessage').innerHTML='<div class="notice bad">情報整理は不正解です。まもなく次の問題へ進みます。</div>';endAttempt(base)}else{$('#infoMessage').innerHTML='<div class="notice ok">情報整理は正解です。続いて使う式を選びます。</div>';state.pendingLog=base;setTimeout(()=>{const summary=vars.map(v=>`<span>${v} = ${a[v]}</span>`).join('');$('#formulaContext').innerHTML=`<div class="mini-problem">${escapeHTML(state.current.text)}</div><div class="summary-vars">${summary}</div>`;$('#infoStage').classList.add('hidden');$('#problemText').classList.add('hidden');$('#formulaStage').classList.remove('hidden');$('#formulaStage').scrollIntoView({behavior:'smooth',block:'start'})},2200)}})
+  $('#checkFormulaBtn').addEventListener('click',()=>{if(!state.selectedFormula)return;$('#checkFormulaBtn').disabled=true;const f=formulas.find(x=>x.id===state.selectedFormula),ok=f.id===state.current.formula.id;state.pendingLog.chosenFormula=f.text;state.pendingLog.formulaCorrect=ok;state.pendingLog.earned=ok;if(ok){state.score++;$('#formulaMessage').innerHTML='<div class="notice ok">正しい式です。1問正答です。まもなく次へ進みます。</div>'}else{$('#formulaMessage').innerHTML='<div class="notice bad">式は不正解です。まもなく次の問題へ進みます。</div>'}endAttempt(state.pendingLog)})
+function duration(ms){const s=Math.max(0,Math.floor(ms/1000)),m=Math.floor(s/60);return `${m}分${String(s%60).padStart(2,'0')}秒`}
+function makeResult(){const end=new Date(),lines=[];lines.push('【物理基礎 公式選択トレーニング 結果】',`クラス・番号：${state.name}`,`ノルマ：${state.quota}問正答`,`正答数：${state.score}問`,`挑戦数：${state.attempts}問`,`開始：${state.start.toLocaleString('ja-JP')}`,`終了：${end.toLocaleString('ja-JP')}`,`所要時間：${duration(end-state.start)}`,'','【問題ごとの詳細】');state.logs.forEach((l,i)=>{lines.push('',`■ 第${i+1}問　${l.id}`,`問題：${l.problem}`,`回答：v₀=${l.studentAnswers['v₀']} / v=${l.studentAnswers.v} / g=${l.studentAnswers.g} / t=${l.studentAnswers.t} / y=${l.studentAnswers.y}`,`情報整理：${l.infoCorrect?'○':'×'}`,`選択した式：${l.chosenFormula}`,`式選択：${l.formulaCorrect===null?'－':l.formulaCorrect?'○':'×'}`,`判定：${l.earned?'正答':'不正解'}`)});lines.push('','【確認用】','各問題IDをアプリの「先生用：問題ID確認」に入力すると、問題文と正解を復元できます。');return lines.join('\n')}
+function showResult(){$('#gameScreen').classList.add('hidden');$('#resultScreen').classList.remove('hidden');$('#topStatus').textContent='ノルマ達成';$('#resultText').textContent=makeResult();window.scrollTo({top:0,behavior:'smooth'})}
+$('#startBtn').addEventListener('click',()=>{const cls=$('#studentClass').value,num=$('#studentNumber').value;if(!cls||!num){alert('クラスと番号を選択してください。');(!cls?$('#studentClass'):$('#studentNumber')).focus();return}const name=`${cls}-${num}`;state={name,quota:Number($('#quota').value),score:0,attempts:0,start:new Date(),logs:[],current:null,selectedFormula:null,used:new Set()};$('#startScreen').classList.add('hidden');$('#resultScreen').classList.add('hidden');$('#gameScreen').classList.remove('hidden');updateStats();newQuestion()})
+$('#copyBtn').addEventListener('click',async()=>{const text=$('#resultText').textContent;let copied=false;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text);copied=true}}catch(e){}if(!copied){try{const ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';ta.style.pointerEvents='none';document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,ta.value.length);copied=document.execCommand('copy');document.body.removeChild(ta)}catch(e){copied=false}}if(copied){$('#copyMessage').innerHTML='<div class="notice ok">結果をコピーしました。</div>'}else{const r=document.createRange();r.selectNodeContents($('#resultText'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$('#copyMessage').innerHTML='<div class="notice warn">端末の制限で自動コピーできませんでした。結果を選択したので、表示されたメニューから「コピー」を選んでください。</div>'}})
+$('#restartBtn').addEventListener('click',()=>location.reload())
+function openTeacher(){['startScreen','gameScreen','resultScreen'].forEach(id=>$('#'+id).classList.add('hidden'));$('#teacherScreen').classList.remove('hidden');$('#topStatus').textContent='先生用確認';$('#lookupResult').innerHTML='';window.scrollTo({top:0,behavior:'smooth'})}
+$('#teacherOpenBtn').addEventListener('click',openTeacher);$('#teacherBackBtn').addEventListener('click',()=>{location.reload()})
+$('#lookupBtn').addEventListener('click',()=>{const seed=parseId($('#lookupId').value);if(seed===null){$('#lookupResult').innerHTML='<div class="notice bad">問題IDの形式または確認文字が正しくありません。</div>';return}const q=questionFromSeed(seed);$('#lookupResult').innerHTML=`<div class="answer"><div class="qid">${q.id}</div><h3>${escapeHTML(q.text)}</h3><table class="teacher-table"><tr><th>項目</th><th>正解</th></tr>${vars.map(v=>`<tr><td>${v}</td><td>${q.answers[v]}</td></tr>`).join('')}<tr><td>式</td><td>${q.formula.text}</td></tr></table></div>`})
+$('#teacherFormulaList').innerHTML='<table class="teacher-table"><tr><th>運動</th><th>式</th></tr>'+formulas.map(f=>`<tr><td>${f.group}</td><td>${f.text}</td></tr>`).join('')+'</table>';
+})();
+</script>
+</body>
+</html>
